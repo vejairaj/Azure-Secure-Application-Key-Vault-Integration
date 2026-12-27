@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure Key Vault Demo</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #0078d4;
+        }
+
+        .item {
+            padding: 15px;
+            margin: 12px 0;
+            background: #f0f4f8;
+            border-radius: 6px;
+        }
+
+        a {
+            display: inline-block;
+            margin: 8px;
+            padding: 10px 15px;
+            background: #0078d4;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Azure Key Vault Demo</h1>
+
+        <p>Secure application configuration management.</p>
+
+        <div class="item">
+            <strong>Application:</strong> Azure Flask Application
+        </div>
+
+        <div class="item">
+            <strong>Secret Management:</strong> Azure Key Vault
+        </div>
+
+        <div class="item">
+            <strong>Authentication:</strong> Managed Identity / Azure CLI
+        </div>
+
+        <h3>Available Operations</h3>
+
+        <a href="/health">Health Check</a>
+        <a href="/secrets">Retrieve Secrets</a>
+        <a href="/keys">List Keys</a>
+        <a href="/certificates">List Certificates</a>
+    </div>
+</body>
+</html>
+

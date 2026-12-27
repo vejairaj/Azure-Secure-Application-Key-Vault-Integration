@@ -1,0 +1,19 @@
+1# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
